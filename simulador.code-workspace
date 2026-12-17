@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../Instrumentação Aplicado a Geotecnia/inclinometro/simulador"
+		},
+		{
+			"name": "esp32s3_adxl345",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

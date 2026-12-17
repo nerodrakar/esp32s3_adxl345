@@ -1,0 +1,57 @@
+
+{
+  "name": "ADXL345",
+  "author": "JUAN JOSE RAMIREZ BETANCUR",
+  "pins": [
+    "GND",
+    "VCC",
+    "CS",
+    "INT1",
+    "INT2",
+    "SDO",
+    "SDA",
+    "SCL"
+  ],
+  "controls": [
+    {
+      "id": "Controlx",
+      "label": "Eixo X (LSB)",
+      "type": "range",
+      "min": -512,
+      "max": 511,
+      "step": 1
+    },
+    {
+      "id": "Controly",
+      "label": "Eixo Y (LSB)",
+      "type": "range",
+      "min": -512,
+      "max": 511,
+      "step": 1
+    },
+    {
+      "id": "Controlz",
+      "label": "Eixo Z (LSB)",
+      "type": "range",
+      "min": -512,
+      "max": 511,
+      "step": 1
+    },
+    {
+      "id": "Frequency",
+      "label": "Frequencia (Hz)",
+      "type": "range",
+      "min": 5,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "Amplitude",
+      "label": "Amplitude (LSB)",
+      "type": "range",
+      "min": 0,
+      "max": 200,
+      "step": 1
+    }
+  ]
+}
